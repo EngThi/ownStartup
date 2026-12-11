@@ -57,7 +57,7 @@ A financial unit economics simulator and quantitative analysis testbed built wit
 
 ## Live Deployment
 
-- **Alternative Mirror**: [ownstartup.streamlit.app](https://ownstartup.streamlit.app)
+- **Streamlit deployment**: [ownstartup.streamlit.app](https://ownstartup.streamlit.app)
 
 ---
 
